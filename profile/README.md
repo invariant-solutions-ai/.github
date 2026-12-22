@@ -1,54 +1,53 @@
-
 # Invariant Solutions
 
-**Software Engineering | Cloud Architecture | Application Modernization | Applied AI**
+### Software Engineering · Cloud Architecture · Application Modernization · Applied AI
 
-https://invariantsolutions.ai · [GitHub organization](https://github.com/invariant-solutions-ai)
+[Website](https://invariantsolutions.ai) | [GitHub organization](https://github.com/invariant-solutions-ai) | [Founder: Manny Ovena](https://github.com/manny-ovena)
 
-Invariant Solutions is a software engineering consultancy focused on helping organizations design, build, and modernize reliable software systems.
+**Invariant Solutions LLC** is an independent software engineering consultancy focused on designing, building, and modernizing reliable software systems. We bring a pragmatic approach to distributed architectures, cloud platforms, backend engineering, and practical AI integration.
 
-We approach complex technical challenges with pragmatic architecture, strong implementation practices, and attention to long-term maintainability.
+## Engineering capabilities
 
-## What we focus on
+### Software architecture and modernization
 
-### Software architecture and backend engineering
-- Enterprise application and API development
-- Distributed systems and service design
-- System integration and application modernization
-- Data architecture and migration planning
+- Backend services, APIs, and system integration
+- Distributed system design and platform evolution
+- Data modeling and migration planning
+- Reliability, performance, and maintainability
 
-### Cloud engineering
+### Cloud and platform engineering
+
 - AWS and Azure architecture
-- Cloud-native applications and serverless systems
-- Containers, Kubernetes, and infrastructure as code
-- Reliability, security, and observability
+- Cloud-native applications and infrastructure as code
+- Containers and Kubernetes
+- Security, deployment practices, and observability
 
 ### Applied AI engineering
-- LLM-enabled applications and workflows
-- Tool integration and intelligent automation
-- Practical approaches to evaluation and production readiness
 
-## Technology areas
+- LLM-enabled application integration
+- Tool-driven workflows and intelligent automation
+- Production-oriented considerations including reliability, evaluation, and security
 
-**Backend:** C#/.NET, Go, Python  
-**Web:** TypeScript, React  
-**Cloud:** AWS, Azure, Kubernetes, Docker  
-**Data:** PostgreSQL, SQL Server, Cosmos DB, DynamoDB
+## Public engineering work
 
-## Engineering principles
+### [Microservices Reference Platform](https://github.com/invariant-solutions-ai/microservice-reference-platform)
 
-1. Start with the business problem and operational constraints.
-2. Choose technologies based on fit, not novelty.
-3. Keep designs understandable and maintainable.
-4. Treat reliability, security, and observability as core requirements.
-5. Make tradeoffs explicit and deliver iteratively.
+A public Go microservices reference implementation exploring independently deployable services and observable backend architecture.
 
-## Repositories
+**Current implementation:** HTTP edge routing, an Orders service, PostgreSQL persistence, structured logging, OpenTelemetry trace propagation and export, Docker Compose development, and automated tests.
 
-This organization is home to Invariant Solutions engineering work and public projects as they become available. Repository documentation describes the purpose and maturity of each project.
+**Current limitations:** This is an early working vertical slice, **not a production-ready deployment template**. Authentication, authorization, asynchronous messaging, Kubernetes deployment, and production secret management are deferred. See the [repository README](https://github.com/invariant-solutions-ai/microservice-reference-platform#readme) and [architecture documentation](https://github.com/invariant-solutions-ai/microservice-reference-platform/blob/main/docs/architecture.md).
 
-## Get in touch
+## Our approach
 
-Learn more or start a conversation at **[invariantsolutions.ai](https://invariantsolutions.ai)**.
+1. Understand the business problem and operating constraints.
+2. Make architecture and technology tradeoffs explicit.
+3. Design for security, reliability, and observability.
+4. Prefer maintainable solutions over unnecessary complexity.
+5. Deliver incrementally and validate results.
 
-Founded by https://github.com/manny-ovena.
+## Work with us
+
+For software architecture, modernization, cloud engineering, or applied AI inquiries, visit **[invariantsolutions.ai](https://invariantsolutions.ai)**.
+
+Our website's source code is private; public repositories are provided separately as engineering references.
